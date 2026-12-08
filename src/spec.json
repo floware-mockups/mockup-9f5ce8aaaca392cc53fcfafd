@@ -1,0 +1,331 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Programma gli appuntamenti della biblioteca, consulta le iscrizioni e controlla i posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-eventi",
+      "title": "Calendario eventi",
+      "description": "Prossimi appuntamenti e disponibilità delle iniziative culturali.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "74"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "46"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Luogo",
+        "Iscrizioni",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "10:00",
+          "Storie in cerchio",
+          "Lettura",
+          "Sala Lumo",
+          "14",
+          "6"
+        ],
+        [
+          "13/06/2026",
+          "16:30",
+          "Taccuino di viaggio",
+          "Laboratorio",
+          "Aula Vela",
+          "9",
+          "11"
+        ],
+        [
+          "14/06/2026",
+          "11:00",
+          "Pagine sonore",
+          "Incontro",
+          "Sala Nubi",
+          "18",
+          "2"
+        ],
+        [
+          "15/06/2026",
+          "17:00",
+          "Piccoli mondi di carta",
+          "Laboratorio",
+          "Aula Lumo",
+          "7",
+          "13"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Racconti al crepuscolo",
+          "Lettura",
+          "Sala Vela",
+          "12",
+          "8"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Atlante delle meraviglie",
+          "Incontro",
+          "Sala Nubi",
+          "6",
+          "14"
+        ],
+        [
+          "18/06/2026",
+          "16:00",
+          "Segnalibri dipinti",
+          "Laboratorio",
+          "Aula Vela",
+          "5",
+          "15"
+        ],
+        [
+          "19/06/2026",
+          "17:30",
+          "Voci di carta",
+          "Lettura",
+          "Sala Lumo",
+          "3",
+          "17"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Luogo",
+        "Iscrizioni",
+        "Posti rimasti"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni agli eventi",
+      "description": "Elenco delle prenotazioni e degli appuntamenti a cui si riferiscono.",
+      "metrics": [
+        {
+          "label": "Iscrizioni attive",
+          "value": "8"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "Confermate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Partecipante",
+        "Evento",
+        "Stato iscrizione",
+        "Posti prenotati"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "10:00",
+          "Lumo Riva",
+          "Storie in cerchio",
+          "Confermata",
+          "1"
+        ],
+        [
+          "13/06/2026",
+          "16:30",
+          "Vela Neri",
+          "Taccuino di viaggio",
+          "Confermata",
+          "2"
+        ],
+        [
+          "14/06/2026",
+          "11:00",
+          "Nubi Sella",
+          "Pagine sonore",
+          "In attesa",
+          "1"
+        ],
+        [
+          "15/06/2026",
+          "17:00",
+          "Riva Lumo",
+          "Piccoli mondi di carta",
+          "Confermata",
+          "1"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Sella Vela",
+          "Racconti al crepuscolo",
+          "Confermata",
+          "2"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Neri Nubi",
+          "Atlante delle meraviglie",
+          "In attesa",
+          "1"
+        ],
+        [
+          "18/06/2026",
+          "16:00",
+          "Vela Riva",
+          "Segnalibri dipinti",
+          "Confermata",
+          "1"
+        ],
+        [
+          "19/06/2026",
+          "17:30",
+          "Lumo Sella",
+          "Voci di carta",
+          "Confermata",
+          "1"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Partecipante",
+        "Evento",
+        "Stato iscrizione",
+        "Posti prenotati"
+      ]
+    },
+    {
+      "id": "spazi-e-capienze",
+      "title": "Spazi e capienze",
+      "description": "Consulta la disponibilità delle sale e verifica le capienze previste per gli eventi.",
+      "metrics": [
+        {
+          "label": "Spazi disponibili",
+          "value": "3"
+        },
+        {
+          "label": "Eventi assegnati",
+          "value": "8"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "60"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Spazio",
+        "Evento",
+        "Capienza",
+        "Iscritti",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "10:00",
+          "Sala Lumo",
+          "Storie in cerchio",
+          "20",
+          "14",
+          "6"
+        ],
+        [
+          "13/06/2026",
+          "16:30",
+          "Aula Vela",
+          "Taccuino di viaggio",
+          "20",
+          "9",
+          "11"
+        ],
+        [
+          "14/06/2026",
+          "11:00",
+          "Sala Nubi",
+          "Pagine sonore",
+          "20",
+          "18",
+          "2"
+        ],
+        [
+          "15/06/2026",
+          "17:00",
+          "Aula Lumo",
+          "Piccoli mondi di carta",
+          "20",
+          "7",
+          "13"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Sala Vela",
+          "Racconti al crepuscolo",
+          "20",
+          "12",
+          "8"
+        ],
+        [
+          "17/06/2026",
+          "10:30",
+          "Sala Nubi",
+          "Atlante delle meraviglie",
+          "20",
+          "6",
+          "14"
+        ],
+        [
+          "18/06/2026",
+          "16:00",
+          "Aula Vela",
+          "Segnalibri dipinti",
+          "20",
+          "5",
+          "15"
+        ],
+        [
+          "19/06/2026",
+          "17:30",
+          "Sala Lumo",
+          "Voci di carta",
+          "20",
+          "3",
+          "17"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Spazio",
+        "Evento",
+        "Capienza",
+        "Iscritti",
+        "Posti rimasti"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
